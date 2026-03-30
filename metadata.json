@@ -1,0 +1,5 @@
+{
+  "name": "VoiceDraft AI",
+  "description": "Transforma tus notas de voz en documentos profesionales (presupuestos, propuestas, reportes) usando IA.",
+  "requestFramePermissions": ["microphone"]
+}
